@@ -51,6 +51,8 @@
 - Gain experience in real-world data analysis  
 - Pursue opportunities in Data Science / Data Analytics
 
+---
+
 ## 📫 Contact Me
 - 📧 Email: vy.le@dal.ca
 - 💼 LinkedIn: https://www.linkedin.com/in/vy-le-b3717020a/
